@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+<title>Contact - RZHN Websites</title></head>
+<body>
+<header class="header">
+  <div class="site-title">RZHN Websites</div>
+  <nav class="nav" id="nav">
+    <a href="index.html">Home</a>
+    <a href="about.html">Over Ons</a>
+    <a href="services.html">Diensten</a>
+    <a href="order.html">Bestellen</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <button class="hamburger" aria-label="Menu">☰</button>
+  <button class="mode-toggle" aria-label="Toggle Dark Mode">🌙</button>
+<button class="hamburger">☰</button></header>
+<section class="page">
+  <h1 class="title">Contact</h1>
+  <p>Heb je vragen of wil je direct starten? Vul het formulier in en wij reageren snel.</p>
+  <form class="contact-form" action="https://formspree.io/f/xyzaaopy" method="POST">
+    <input type="text" name="name" placeholder="Naam" required>
+    <input type="email" name="email" placeholder="Email" required>
+    <textarea name="message" placeholder="Bericht" required></textarea>
+    <button type="submit" class="btn primary">Verstuur</button>
+  </form>
+</section>
+<footer>
+  <div class="footer-cols">
+    <div>
+      <h4>RZHN Websites</h4>
+      <p>Levering binnen 3 dagen. Professionele websites voor jouw bedrijf.</p>
+    </div>
+    <div>
+      <h4>Navigatie</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">Over Ons</a></li>
+        <li><a href="services.html">Diensten</a></li>
+        <li><a href="order.html">Bestellen</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <p>Email: ghasemirazhan@gmail.com</p>
+    </div>
+  </div>
+  <p class="copy">&copy; 2025 RZHN Websites. Alle rechten voorbehouden.</p>
+</footer>
+<script>
+const btn=document.querySelector('.hamburger');const nav=document.getElementById('nav');btn.addEventListener('click',()=>{nav.classList.toggle('open');});
+const modeBtn=document.querySelector('.mode-toggle');modeBtn.addEventListener('click',()=>{document.body.classList.toggle('dark');});
+</script>
+
+<script>
+const sidebar=document.createElement('div');sidebar.className='sidebar';sidebar.innerHTML='<a href="index.html">Home</a><a href="services.html">Services</a><a href="order.html">Order</a><a href="contact.html">Contact</a>';document.body.appendChild(sidebar);
+const hamburger=document.querySelector('.hamburger');hamburger?.addEventListener('click',()=>{sidebar.classList.toggle('open');});
+</script>
+</body>
+</html>
